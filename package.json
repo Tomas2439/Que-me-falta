@@ -1,11 +1,15 @@
 {
-  "name": "todo list",
+  "name": "Que-me-falta",
   "version": "1.0.0",
-  "description": "",
+  "description": "Odin Project - To do List - Que me falta? App de recordatorio. Realizada con Webpack, Javascript y Html.",
+  "homepage": "https://Tomas2439.github.io/Que-me-falta",
   "main": "index.js",
   "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "webpack serve --open",
-    "build": "webpack"
+    "build": "webpack --mode production",
+    "predeploy": "pnpm run build",
+    "deploy": "gh-pages -d dist"
   },
   "keywords": [],
   "author": "",
@@ -19,6 +23,7 @@
   },
   "devDependencies": {
     "css-loader": "^7.1.4",
+    "gh-pages": "^6.3.0",
     "html-loader": "^5.1.0",
     "html-webpack-plugin": "^5.6.7",
     "style-loader": "^4.0.0",
